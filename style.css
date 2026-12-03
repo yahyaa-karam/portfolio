@@ -84,3 +84,18 @@
 .agent-flow li span{font:700 .72rem var(--mono);color:#41623d;margin-right:8px}
 .agent-flow li p{font-size:.9rem;color:var(--muted);margin-top:4px}
 @media(max-width:570px){.case-main ol.agent-flow{grid-template-columns:1fr}}
+
+/* Keep the mobile header and all three contact actions inside the viewport,
+   even when the operating system uses wider fallback fonts. */
+@media (max-width:720px){
+  .top-inner{grid-template-columns:minmax(0,1fr) auto}
+  .top-inner .wordmark{gap:7px;min-width:0}
+  .top-inner .wordmark>span:last-child{min-width:0;white-space:normal}
+  .top-inner .cv{font-size:.81rem;padding-inline:7px}
+  .top-inner nav{min-width:0;max-width:100%}
+}
+@media (max-width:620px){
+  .contact-actions{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(0,.76fr) minmax(0,1.12fr);gap:6px;width:100%}
+  .contact-actions .button{min-width:0;min-height:45px;white-space:normal;overflow-wrap:normal;justify-content:center;text-align:center;padding:6px 3px;line-height:1.2;font-size:clamp(.72rem,2.85vw,.88rem)}
+  .contact-actions .button>svg,.contact-actions .button>span[aria-hidden]{display:none}
+}
