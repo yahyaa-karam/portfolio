@@ -1,0 +1,1 @@
+{"name":"yahia-karam-portfolio","version":"1.0.0","private":true,"scripts":{"start":"node preview-server.mjs","test":"playwright test","report":"playwright show-report"},"devDependencies":{"@playwright/test":"1.65.2"},"engines":{"node":">=20"}}

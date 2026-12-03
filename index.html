@@ -1,468 +1,147 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <title>Karam. – Portfolio</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- Font Awesome – fixed version -->
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
-    <!-- Your CSS -->
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio de Yahia Karam, ingénieur test logiciel junior à Casablanca. Expérience en tests fonctionnels et API, étude de cas et automatisation Playwright.">
+<meta name="theme-color" content="#f6f5ee">
+<title>Yahia Karam | Portfolio QA logiciel</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-
-<header class="top-header">
-    <div class="header-left">
-        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
-            <i class="fa-regular fa-moon"></i>
-        </button>
-        <a href="https://github.com/yahyaa-karam" target="_blank" class="icon-btn" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/yahia-karam/" target="_blank" class="icon-btn" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
-        </a>
-    </div>
-
-    <div class="header-center">
-        Karam.
-    </div>
-
-    <div class="header-right">
-        <!-- empty on purpose for symmetry -->
-    </div>
-</header>
-
-<main>
-
-    <!-- HERO -->
-    <section id="home" class="hero section fade">
-        <div class="hero-inner">
-            <div class="hero-photo-wrapper">
-                <!-- Profile portrait -->
-                <img src="assets/profile-2026.png" alt="Yahia Karam" class="hero-photo">
-                <!-- If you use another name/path, just change the src above -->
-            </div>
-            <div class="hero-text">
-                <h1>Yahia Karam</h1>
-                <p class="hero-role">Software Engineer &amp; QA Engineer</p>
-                <p class="hero-desc">
-                    I am a computer science and networks engineer, specializing in MIAGE, with
-                    experience in functional validation, API testing and software development.
-                    Following my software development internship at CGI, I am looking for a
-                    software quality assurance (QA) position.
-                </p>
-                <div class="hero-actions">
-                    <a href="assets/CV_Yahia_Karam_2026.pdf" class="btn ghost" download>
-                        <i class="fa-solid fa-download"></i>
-                        Download CV
-                    </a>
-                    <a href="#contact" class="btn primary">
-                        <i class="fa-regular fa-paper-plane"></i>
-                        Contact me
-                    </a>
-                    <a href="https://github.com/yahyaa-karam" target="_blank" class="btn ghost">
-                        <i class="fab fa-github"></i>
-                        View GitHub
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- STICKY SECTION NAV -->
-    <nav class="section-nav">
-        <ul>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+<body id="top">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="wordmark" href="#top" aria-label="Yahia Karam, accueil"><span class="mark" aria-hidden="true">YK</span><span>Yahia Karam<span class="period">.</span></span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#work">Projets</a><a href="#competences">Compétences</a><a href="#experience">Expérience</a><a href="#contact">Contact</a>
     </nav>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section fade">
-        <h2 class="section-title">Skills</h2>
-        <div class="skills-grid">
-
-            <div class="skill-block">
-                <div class="skill-header">
-                    <i class="fa-solid fa-code"></i>
-                    <h3>Programming</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>C</span><span>C++</span><span>Python</span>
-                    <span>PHP</span><span>HTML</span><span>CSS</span>
-                    <span>JavaScript</span><span>TypeScript</span><span>C#</span><span>Java</span><span>JEE</span>
-                </div>
-            </div>
-
-            <div class="skill-block">
-                <div class="skill-header">
-                    <i class="fa-solid fa-layer-group"></i>
-                    <h3>Frameworks</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>React JS</span><span>Bootstrap</span>
-                    <span>.NET</span><span>Spring Boot</span><span>FastAPI</span>
-                </div>
-            </div>
-
-            <div class="skill-block">
-                <div class="skill-header">
-                    <i class="fa-solid fa-database"></i>
-                    <h3>Databases</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>PostgreSQL</span><span>MySQL</span><span>Oracle</span><span>PL/SQL</span><span>MongoDB</span>
-                </div>
-            </div>
-
-            <div class="skill-block">
-                <div class="skill-header">
-                    <i class="fa-solid fa-toolbox"></i>
-                    <h3>Tools & DevOps</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>Git</span><span>GitHub</span><span>Azure DevOps</span>
-                    <span>Docker</span><span>Power BI</span><span>Postman</span>
-                    <span>Android Studio</span><span>Kubernetes</span><span>Azure</span>
-                    <span>Agile Scrum</span><span>UML</span>
-                </div>
-            </div>
-
-            <div class="skill-block">
-                <div class="skill-header">
-                    <i class="fa-solid fa-vial"></i>
-                    <h3>Testing &amp; Quality Assurance</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>JUnit</span><span>SonarQube</span>
-                    <span>Selenium</span><span>Functional testing</span><span>API testing</span><span>Postman</span>
-                </div>
-            </div>
-
-            <div class="skill-block">
-                <div class="skill-header">
-                    <i class="fa-solid fa-people-group"></i>
-                    <h3>Soft skills</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>Team player</span><span>Adaptable</span><span>Dynamic</span>
-                </div>
-            </div>
-
+    <a class="cv" href="assets/CV_Yahia_Karam_2026.pdf" target="_blank" rel="noopener noreferrer">Télécharger le CV <span aria-hidden="true">↓</span></a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="kicker status"><span aria-hidden="true"></span> À LA RECHERCHE D’UN POSTE QA JUNIOR · CASABLANCA</p>
+      <h1 id="hero-title">Yahia Karam<span class="period">.</span><br><em>Ingénieur test logiciel</em></h1>
+      <p class="intro">Je teste les parcours utilisateurs et les API qui les font fonctionner. Chez CGI, j’ai validé des fonctionnalités de gestion des tickets et des API REST sur une plateforme interne de support informatique.</p>
+      <div class="actions">
+        <a class="button primary" href="#work">Voir mes projets QA <svg class="link-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4 12 12M5 12h7V5"/></svg></a>
+        <a class="button secondary" href="https://github.com/yahyaa-karam">GitHub <svg class="link-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+      </div>
+      <ul class="skills" aria-label="Compétences QA"><li>Tests fonctionnels</li><li>API REST</li><li>Cypress</li><li>Playwright · projets personnels</li></ul>
+    </div>
+    <figure class="portrait">
+      <div class="photo-frame"><img src="assets/profile-2026.png" width="1086" height="1448" alt="Yahia Karam" fetchpriority="high"></div>
+      <figcaption><span>YAHIA KARAM</span><span>QA / LOGICIEL</span></figcaption>
+    </figure>
+  </section>
+  <section id="work" class="work band" aria-labelledby="work-title">
+    <div class="wrap">
+      <p class="kicker section-label">01 / PROJETS QA</p>
+      <div class="section-heading"><h2 id="work-title">Mes projets QA<span class="period">.</span></h2><p>Une étude de cas QA, mes travaux chez CGI et une sélection de projets d’application. <a class="text-link jump-link" href="#autres-projets">Voir les autres projets ↓</a></p></div>
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="kicker">ÉTUDE DE CAS 01 · TEST DU PORTFOLIO</p>
+          <h3>Des liens qui n’ouvraient aucun projet</h3>
+          <p>Dans l’ancienne version, cinq liens n’ouvraient aucune fiche. Essaie le même clic avant et après la correction.</p>
+          <a class="text-link" href="evidence/portfolio-qa.html">Voir le bug, la correction et les tests <svg class="link-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
         </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section id="education" class="section fade">
-        <h2 class="section-title">Education</h2>
-        <div class="timeline">
-
-            <div class="timeline-item">
-                <div class="timeline-year">2021 – 2026</div>
-                <div class="timeline-content">
-                    <h3>Engineering Degree – Computer Science &amp; Networks, MIAGE</h3>
-                    <p>EMSI, Marrakech</p>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-year">2019 – 2021</div>
-                <div class="timeline-content">
-                    <h3>Specialized Technician Diploma in Electronics Manufacturing</h3>
-                    <p>ISTA Tamansourt, Marrakech</p>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-year">2019</div>
-                <div class="timeline-content">
-                    <h3>Baccalaureate – Physical Sciences</h3>
-                    <p>Lycée El Awail, Marrakech</p>
-                </div>
-            </div>
+        <div class="check-panel">
+          <div class="check-head"><span class="signal" aria-hidden="true"></span> PARCOURS RECRUTEUR <span>QA–01</span></div>
+          <ul>
+            <li><span aria-hidden="true">01</span> Ouvrir une étude de cas</li>
+            <li><span aria-hidden="true">02</span> Télécharger le CV depuis l’accueil</li>
+            <li><span aria-hidden="true">03</span> Accéder au contact sur mobile et au clavier</li>
+          </ul>
+          <small>Résultats et limites des tests dans l’étude de cas.</small>
         </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section fade">
-        <h2 class="section-title">Experience</h2>
-        <div class="exp-list">
-
-            <article class="exp-card">
-                <div class="exp-top">
-                    <div>
-                        <h3>Software Development Intern – CGI</h3>
-                        <p class="exp-location">Casablanca, Morocco</p>
-                    </div>
-                    <div class="exp-year">Mar 2026 – Aug 2026</div>
-                </div>
-                <p class="exp-role"><strong>CGI-FLOW – Intranet &amp; Quality Assurance</strong></p>
-                <ul>
-                    <li>Tested and validated CGI-FLOW features and REST APIs.</li>
-                    <li>Contributed to verifying the IT ticket management module and validating communication between services.</li>
-                    <li>Developed the intranet for ticket, schedule and transport management using React and TypeScript, with Keycloak authentication.</li>
-                    <li>Participated in developing an AI module for ticket analysis.</li>
-                </ul>
-            </article>
-
-            <article class="exp-card">
-                <div class="exp-top">
-                    <div>
-                        <h3>Stagiaire – Innovatech Consulting</h3>
-                        <p class="exp-location">Casablanca</p>
-                    </div>
-                    <div class="exp-year">Jul 2025 – Sep 2025</div>
-                </div>
-                <p class="exp-role"><strong>DigiCard – Mobile QR Security App</strong></p>
-                <ul>
-                    <li>Developed an Android app to verify links scanned from QR codes using OCR.</li>
-                    <li>Implemented secure authentication and account creation using JWT.</li>
-                    <li>Integrated VirusTotal API to analyze and classify links as safe or suspicious.</li>
-                    <li>Designed history and status views for all previous scans.</li>
-                    <li>Tech stack: Java (Android Studio), Spring Boot, MongoDB, VirusTotal API, Figma.</li>
-                </ul>
-            </article>
-
-            <article class="exp-card">
-                <div class="exp-top">
-                    <div>
-                        <h3>Stagiaire en développement web – Jamal Optic</h3>
-                        <p class="exp-location">Marrakech</p>
-                    </div>
-                    <div class="exp-year">Aug 2024 – Sep 2024</div>
-                </div>
-                <p class="exp-role"><strong>Optic Helper – Web Management Tool</strong></p>
-                <ul>
-                    <li>Built modules to manage stock, suppliers and clients for an optician.</li>
-                    <li>Implemented invoice management and basic reporting features.</li>
-                    <li>Tech stack: PHP, HTML, JavaScript, Bootstrap.</li>
-                </ul>
-            </article>
-
-        </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section fade">
-        <h2 class="section-title">Projects</h2>
-
-        <div class="project-card">
-            <div class="project-media">
-                <div class="project-placeholder">CGI-FLOW</div>
-            </div>
-            <div class="project-body">
-                <div class="project-header">
-                    <h3>CGI-FLOW – Internal Collaboration &amp; AI Ticket Support</h3>
-                    <span class="project-year">Final-year internship · 2026</span>
-                </div>
-                <p>
-                    Contributed to an internal platform for CGI employees to communicate and
-                    for supervisors to manage employee schedules. Its AI tools help draft
-                    structured ticket resolution reports and support supervisors in evaluating
-                    those reports against predefined quality criteria.
-                </p>
-                <p>
-                    Developed intranet features with React and TypeScript, integrated Keycloak
-                    authentication, and tested platform functionality and REST APIs.
-                </p>
-                <div class="project-tags">
-                    <span>React</span><span>TypeScript</span><span>Keycloak</span>
-                    <span>AI</span><span>Functional testing</span><span>API testing</span>
-                </div>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-media">
-                <!-- Placeholder image for MedScan -->
-                <!-- Replace src with a real screenshot later -->
-                <div class="project-placeholder">MedScan</div>
-            </div>
-            <div class="project-body">
-                <div class="project-header">
-                    <h3>MedScan – OCR Medication Scanner</h3>
-                    <span class="project-year">Academic</span>
-                </div>
-                <p>
-                    Mobile application that scans medication packages using OCR, extracts the
-                    drug name and retrieves structured information from a backend API
-                    connected to open-data sources and a MongoDB database.
-                </p>
-                <div class="project-tags">
-                    <span>Android</span><span>Java</span><span>Spring Boot</span>
-                    <span>MongoDB</span><span>OCR</span>
-                </div>
-                <!-- Later you can link this arrow to a dedicated details page -->
-                <a href="#" class="project-arrow" title="More details (coming soon)">
-                    <i class="fa-solid fa-arrow-right-long"></i>
-                </a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-media">
-                <div class="project-placeholder">DigiCard</div>
-            </div>
-            <div class="project-body">
-                <div class="project-header">
-                    <h3>DigiCard – QR Link Checker</h3>
-                    <span class="project-year">Internship</span>
-                </div>
-                <p>
-                    Android app that scans QR codes, extracts URLs with OCR and checks their
-                    safety using VirusTotal. Users can view historical analyses and link
-                    status with a clean mobile UI.
-                </p>
-                <div class="project-tags">
-                    <span>Android</span><span>Spring Boot</span><span>MongoDB</span>
-                    <span>JWT</span><span>VirusTotal API</span><span class="tag-private">private</span>
-                </div>
-                <a href="#" class="project-arrow" title="More details (coming soon)">
-                    <i class="fa-solid fa-arrow-right-long"></i>
-                </a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-media">
-                <div class="project-placeholder">E-Commerce</div>
-            </div>
-            <div class="project-body">
-                <div class="project-header">
-                    <h3>E-Commerce Desktop App</h3>
-                    <span class="project-year">Academic</span>
-                </div>
-                <p>
-                    JavaFX application to manage products, shopping cart and orders,
-                    simulating a complete online shop workflow.
-                </p>
-                <div class="project-tags">
-                    <span>Java</span><span>JavaFX</span>
-                </div>
-                <a href="#" class="project-arrow" title="More details (coming soon)">
-                    <i class="fa-solid fa-arrow-right-long"></i>
-                </a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-media">
-                <div class="project-placeholder">Medical Records</div>
-            </div>
-            <div class="project-body">
-                <div class="project-header">
-                    <h3>Electronic Medical Records</h3>
-                    <span class="project-year">Academic</span>
-                </div>
-                <p>
-                    Desktop application to create, consult and manage patients’ medical
-                    records with a user-friendly interface.
-                </p>
-                <div class="project-tags">
-                    <span>Python</span><span>Qt Designer</span><span>PowerAMC</span>
-                </div>
-                <a href="#" class="project-arrow" title="More details (coming soon)">
-                    <i class="fa-solid fa-arrow-right-long"></i>
-                </a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-media">
-                <div class="project-placeholder">ScrumFlow</div>
-            </div>
-            <div class="project-body">
-                <div class="project-header">
-                    <h3>ScrumFlow – SCRUM Project Management</h3>
-                    <span class="project-year">Academic</span>
-                </div>
-                <p>
-                    Web application to manage tasks, sprints and users following SCRUM
-                    methodology, with a modern stack and containerization.
-                </p>
-                <div class="project-tags">
-                    <span>Spring Boot</span><span>React.js</span>
-                    <span>JWT</span><span>PostgreSQL</span><span>Docker</span>
-                </div>
-                <a href="#" class="project-arrow" title="More details (coming soon)">
-                    <i class="fa-solid fa-arrow-right-long"></i>
-                </a>
-            </div>
-        </div>
-
-    </section>
-
-    <section id="certificates" class="section fade">
-        <h2 class="section-title">Certificates</h2>
-        <div class="exp-list">
-            <article class="exp-card">
-                <h3>Coursera</h3>
-                <ul>
-                    <li>HTML, CSS, and JavaScript for Web Developers</li>
-                    <li>Introduction à la programmation orientée objet (C++)</li>
-                    <li>Introduction to Java and Object-Oriented Programming</li>
-                </ul>
-            </article>
-        </div>
-    </section>
-
-    <section id="languages" class="section fade">
-        <h2 class="section-title">Languages &amp; Interests</h2>
-        <div class="skills-grid">
-            <div class="skill-block">
-                <div class="skill-header"><i class="fa-solid fa-language"></i><h3>Languages</h3></div>
-                <div class="skill-tags">
-                    <span>English — Intermediate</span><span>French — Fluent</span><span>Arabic — Native</span>
-                </div>
-            </div>
-            <div class="skill-block">
-                <div class="skill-header"><i class="fa-solid fa-book-open"></i><h3>Interests</h3></div>
-                <div class="skill-tags"><span>Travel</span><span>Football</span><span>Reading</span></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section fade">
-        <h2 class="section-title">Contact</h2>
-        <div class="contact-card">
-            <div class="contact-main">
-                <h3>Karam.</h3>
-                <p>Let’s get in touch about software QA opportunities, collaborations or projects.</p>
-            </div>
-            <div class="contact-info">
-                <p><i class="fa-regular fa-envelope"></i> yahia.karam@outlook.com</p>
-                <p><i class="fa-solid fa-phone"></i> +212-628862350</p>
-                <div class="contact-icons">
-                    <a href="https://github.com/yahyaa-karam" target="_blank" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/yahia-karam/" target="_blank" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
+      </article>
+      <div class="cards">
+        <article class="card">
+          <p class="kicker">02 · EXPÉRIENCE PROFESSIONNELLE</p>
+          <h3>CGI-FLOW</h3>
+          <p>Tests fonctionnels et validation d’API REST sur une plateforme interne de support informatique, notamment pour la gestion des tickets et les échanges entre services.</p>
+          <div class="tags"><span>Tests fonctionnels</span><span>API REST</span><span>React / TypeScript</span></div>
+          <a class="text-link" href="#cgi">Voir mon rôle chez CGI <span aria-hidden="true">↓</span></a>
+        </article>
+        <article class="card">
+          <p class="kicker">03 · PROJET PERSONNEL</p>
+          <h3>Agent de recherche d’emploi</h3>
+          <p>Un outil qui repère des offres, les compare à mon profil et prépare un CV adapté. Les tests vérifient les règles de sélection et le suivi des candidatures.</p>
+          <div class="tags"><span>Python</span><span>API REST</span><span>pytest</span></div>
+          <a class="text-link" href="evidence/agent-candidature.html">Voir les scénarios automatisés <svg class="link-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+        </article>
+      </div>
+    <section id="autres-projets" class="project-gallery" aria-labelledby="autres-projets-titre">
+        <p class="kicker section-label">DÉVELOPPEMENT · PROJETS SÉLECTIONNÉS</p>
+        <div class="section-heading"><h2 id="autres-projets-titre">Mes autres projets<span class="period">.</span></h2><p>Applications mobiles, web et de bureau. Chaque fiche présente le besoin, les fonctionnalités et les technologies.</p></div>
+        <div class="cards project-grid"><article class="card project-card"><p class="kicker">APPLICATION ANDROID</p><h3>MedScan</h3><p>Reconnaître le nom d’un médicament sur son emballage et retrouver les informations associées.</p><div class="tags"><span>Android</span><span>Java</span><span>OCR</span></div><a class="text-link" href="evidence/projets.html#medscan" aria-label="Voir le projet MedScan">Voir le projet <span aria-hidden="true">→</span></a></article>
+<article class="card project-card"><p class="kicker">PROJET DE STAGE</p><h3>DigiCard</h3><p>Analyser un lien scanné depuis un QR code avant de l’ouvrir.</p><div class="tags"><span>Android</span><span>Java</span><span>VirusTotal</span></div><a class="text-link" href="evidence/projets.html#digicard" aria-label="Voir le projet DigiCard">Voir le projet <span aria-hidden="true">→</span></a></article>
+<article class="card project-card"><p class="kicker">PROJET ACADÉMIQUE</p><h3>ScrumFlow</h3><p>Organiser les tâches, les sprints et les utilisateurs d’un projet Scrum.</p><div class="tags"><span>React</span><span>Spring Boot</span><span>PostgreSQL</span></div><a class="text-link" href="evidence/projets.html#scrumflow" aria-label="Voir le projet ScrumFlow">Voir le projet <span aria-hidden="true">→</span></a></article>
+<article class="card project-card"><p class="kicker">PROJET ACADÉMIQUE</p><h3>Application e-commerce</h3><p>Reproduire le parcours d’une boutique dans une application de bureau.</p><div class="tags"><span>Java</span><span>JavaFX</span></div><a class="text-link" href="evidence/projets.html#ecommerce" aria-label="Voir le projet Application e-commerce">Voir le projet <span aria-hidden="true">→</span></a></article>
+<article class="card project-card"><p class="kicker">PROJET ACADÉMIQUE</p><h3>Dossiers médicaux électroniques</h3><p>Créer, consulter et gérer des dossiers patients dans une application de bureau.</p><div class="tags"><span>Python</span><span>Qt Designer</span><span>PowerAMC</span></div><a class="text-link" href="evidence/projets.html#dossiers" aria-label="Voir le projet Dossiers médicaux électroniques">Voir le projet <span aria-hidden="true">→</span></a></article></div>
+      </section>
+    </div>
+  </section>
+  <section id="competences" class="wrap competence-section" aria-labelledby="competences-titre">
+    <p class="kicker section-label">02 / COMPÉTENCES</p>
+    <div class="section-heading"><h2 id="competences-titre">Compétences<span class="period">.</span></h2></div>
+    <div class="competence-grid">
+      <article class="card competence-card">
+        <h3>QA et automatisation</h3>
+        <ul>
+          <li><strong>Fonctionnel :</strong> scénarios de test, non-régression et suivi des anomalies.</li>
+          <li><strong>API :</strong> validation d’API REST avec Postman.</li>
+          <li><strong>Automatisation :</strong> Cypress, Selenium, Playwright et pytest.</li>
+        </ul>
+      </article>
+      <article class="card competence-card">
+        <h3>Développement</h3>
+        <ul>
+          <li><strong>Interfaces :</strong> React, JavaScript et TypeScript.</li>
+          <li><strong>Back-end :</strong> Java, Spring Boot, Python et FastAPI.</li>
+          <li><strong>Données et outils :</strong> SQL, PostgreSQL, Git et Docker.</li>
+        </ul>
+      </article>
+      <article class="card competence-card">
+        <h3>Qualités professionnelles</h3>
+        <ul>
+          <li><strong>Esprit analytique :</strong> isoler la cause probable d’un écart.</li>
+          <li><strong>Rigueur :</strong> rendre un test ou une anomalie reproductible.</li>
+          <li><strong>Communication :</strong> expliquer clairement le résultat attendu et le résultat observé.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+  <section id="experience" class="wrap experience" aria-labelledby="experience-title">
+    <p class="kicker section-label">03 / EXPÉRIENCE</p>
+    <div class="section-heading"><h2 id="experience-title">Du développement au test<span class="period">.</span></h2><p>Mon expérience en développement m’aide à remonter d’un problème visible à l’écran jusqu’au service qui en est à l’origine.</p></div>
+    <article class="timeline" id="cgi">
+      <div><p class="kicker">MARS–AOÛT 2026</p><h3>CGI</h3><p>Casablanca, Maroc</p></div>
+      <div><h4>Stagiaire en développement logiciel</h4><ul><li>Test et validation des fonctionnalités de CGI-FLOW et de ses API REST.</li><li>Participation à la vérification du module de gestion des tickets et des échanges entre services.</li><li>Contribution au développement de l’intranet en React et TypeScript, avec une authentification Keycloak.</li></ul></div>
+    </article>
+    <article class="timeline">
+      <div><p class="kicker">JUIL.–SEPT. 2025</p><h3>Innovatech Consulting</h3><p>Casablanca, Maroc</p></div>
+      <div><h4>Stagiaire en développement logiciel · DigiCard</h4><p>Développement d’une application Android qui vérifie les liens scannés depuis des QR codes. Intégration de l’analyse des liens et création des écrans d’historique et de statut.</p></div>
+    </article>
+    <article class="timeline">
+      <div><p class="kicker">FORMATION</p><h3>EMSI Marrakech</h3></div>
+      <div><h4>Diplôme d’ingénieur en informatique et réseaux</h4><p>Option MIAGE.</p></div>
+    </article>
+  </section>
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-inner">
+      <div><p class="kicker">04 / CONTACT</p><h2 id="contact-title">Échangeons sur vos besoins en QA<span>.</span></h2><p>Ouvert aux postes juniors en QA, test logiciel et automatisation.</p></div>
+      <div class="contact-actions">
+        <a class="button primary" href="mailto:yahia.karam@outlook.com">M’envoyer un e-mail <svg class="link-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+        <a class="button outline" href="https://www.linkedin.com/in/yahia-karam/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="link-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+        <a class="button outline" href="assets/CV_Yahia_Karam_2026.pdf" target="_blank" rel="noopener noreferrer">Télécharger le CV <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </section>
 </main>
-
-<footer class="footer">
-    <p>© 2026 Yahia Karam. All rights reserved.</p>
-</footer>
-
-<button id="back-to-top" aria-label="Back to top">
-    <i class="fa-solid fa-chevron-up"></i>
-</button>
-
-<script src="script.js"></script>
+<footer class="wrap footer"><span>© 2026 Yahia Karam</span><a href="#top">Retour en haut ↑</a></footer>
 </body>
 </html>

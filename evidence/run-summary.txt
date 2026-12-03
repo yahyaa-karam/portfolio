@@ -1,0 +1,23 @@
+JOURNAL DE VÉRIFICATION DU PORTFOLIO
+3 décembre 2026, version française
+
+RÉUSSITE  Les études de cas s’ouvrent sans lien sans destination
+RÉUSSITE  Le CV d’origine s’ouvre au format PDF dans un nouvel onglet
+RÉUSSITE  Le contact est accessible sur mobile sans défilement horizontal
+RÉUSSITE  Le clavier permet d’accéder directement au contenu
+RÉUSSITE  La photo d’origine est servie sans modification
+RÉUSSITE  Les trois scénarios de l’agent s’ouvrent
+RÉUSSITE  « Retour en haut » remonte au début sur ordinateur
+RÉUSSITE  « Retour en haut » remonte au début sur mobile
+RÉUSSITE  La démonstration avant/après fonctionne sur ordinateur
+RÉUSSITE  La démonstration avant/après fonctionne sur mobile
+RÉUSSITE  Les cinq cartes restaurées ouvrent chacune la bonne fiche
+RÉUSSITE  Les boutons de contact restent alignés
+RÉUSSITE  Le lien MedScan ouvre GitHub dans un nouvel onglet
+
+RÉUSSITE  Retour ramène aux projets après les clics dans la démonstration
+RÉUSSITE  LinkedIn s’ouvre dans un nouvel onglet
+
+RÉUSSITE  La section Compétences est accessible sur ordinateur et mobile
+
+Ces tests concernent uniquement le portfolio. La navigation mobile a été vérifiée en simulation.
